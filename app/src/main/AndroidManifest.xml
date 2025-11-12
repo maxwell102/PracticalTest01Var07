@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.PracticalTest01Var07">
         <activity
-            android:name=".MainActivity"
+            android:name="ro.pub.cs.systems.eim.practicaltest01var07.PracticalTest01Var07MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.PracticalTest01Var07">
