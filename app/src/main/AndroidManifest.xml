@@ -29,6 +29,11 @@
             </intent-filter>
         </activity>
 
+        <service
+            android:name=".PracticalTest01Var07Service"
+            android:exported="false" />
+
+
     </application>
 
 </manifest>
