@@ -11,17 +11,24 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.PracticalTest01Var07">
+
         <activity
-            android:name="ro.pub.cs.systems.eim.practicaltest01var07.PracticalTest01Var07MainActivity"
+            android:name="ro.pub.cs.systems.eim.practicaltest01var07.PracticalTest01Var07SecondaryActivity"
+            android:exported="true"
+            android:label="Secondary Activity"
+            android:theme="@style/Theme.PracticalTest01Var07" />
+
+        <activity
+            android:name=".PracticalTest01Var07MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.PracticalTest01Var07">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
     </application>
 
 </manifest>
